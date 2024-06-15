@@ -11,3 +11,5 @@ Here are some examples of what you can do:
 [Interactables](wiki/Interactables)
 
 [Triggers](wiki/Triggers)
+
+[Perversion](wiki/Perversion)
