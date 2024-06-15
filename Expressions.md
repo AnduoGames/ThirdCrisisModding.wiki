@@ -188,6 +188,17 @@ Ahegao|Ahegao|Ahegao|![image](https://github.com/AnduoGames/ThirdCrisisModding/a
 Flirty|Flirty|Flirty|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/835b781d-619a-4d96-803e-cba6ca8dce9d)
 
 
+<h1>April</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/51e6ddb9-558b-41a9-b3d6-86c87719ce2a)
+Angry|Angry|Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e15efda6-62ed-4a19-a4f5-82a2a6947a70)
+Happy|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8a1b0f3d-ba16-4592-abdd-1f4b2c0413f1)
+Laugh|Laugh|Laugh|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a26e1cc5-216c-4dc7-bb5d-7222de9b306e)
+Pain|Pain|Pain|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3f99b91c-0119-4019-b9ad-a1eb33518f3f)
+Lewd|Lewd|Lewd|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f67bf545-2cba-4051-995d-66fd560d48b3)
+Sad|Sad|Sad|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4227ceeb-46d7-43b0-ab18-eeaa70bf298a)
 
 
 
