@@ -35,6 +35,7 @@ Troubled|Troubled|Troubled|![image](https://github.com/AnduoGames/ThirdCrisisMod
 
 
 <h1>Jewel</h1>
+
 Eyes|Mouth|Brows|Preview
 ---|---|---|---
 Idle|Idle|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/424df82a-37f9-4f91-b3b9-771d023b6c5a)
@@ -47,6 +48,7 @@ Smirk|Smirk|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/6
 
 
 <h1>Rida</h1>
+
 Eyes|Mouth|Brows|Preview
 ---|---|---|---
 Idle|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/80bfa28d-f814-4272-ae30-60898c4b644f)
