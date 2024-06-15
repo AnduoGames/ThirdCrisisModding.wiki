@@ -1,4 +1,4 @@
-SaveKeys let you store and load variables that will be automatically saved to the users savefile. A Savekey can be of types bool, int and string.
+SaveKeys let you store and load variables that will be automatically saved to the users savefile. A Savekey can be of type bool, int or string.
 
 To set and get these savekeys, you can use the SaveManager class. Here's an example:
 
