@@ -15,3 +15,5 @@ Here are some examples of what you can do:
 [Set / Get Perversion](wiki/Perversion)
 
 [Add NPC's to a level](wiki/NPCs)
+
+[Add new Outfits](wiki/Create-new-clothing)
