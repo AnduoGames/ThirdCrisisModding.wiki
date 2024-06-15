@@ -13,3 +13,5 @@ Here are some examples of what you can do:
 [Triggers](wiki/Triggers)
 
 [Set / Get Perversion](wiki/Perversion)
+
+[Add NPC's to a level](wiki/NPCs)
