@@ -7,3 +7,5 @@ Here are some examples of what you can do:
 [Create a Dialogue](wiki/Create-a-Dialogue)
 
 [Saving / Loading Variables with SaveKeys](wiki/SaveKeys)
+
+[Interactables](wiki/Interactables)
