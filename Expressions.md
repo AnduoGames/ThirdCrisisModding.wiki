@@ -76,4 +76,20 @@ Eyes|Mouth|Brows|Preview
 
 
 
+<h1>Lady</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/5ac32844-cd7f-41a4-8f2a-d1947f1f1c78)
+2|1|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b36d6a0b-1d3f-4889-abcc-fb1d9fc46c03)
+3|1|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a0c4d3e4-5aa9-4eea-8ce3-b0815c93f274)
+4|1|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b0ec18b1-4d00-485f-ac96-6df0f9ec122d)
+5|1|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/56194785-7750-4d5c-8793-42a51403ee60)
+6|1|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/eba55a49-6075-4e6e-a716-43d06b571446)
+7|1|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7f7a5d73-f014-4f2a-a925-f1a47874df35)
+
+
+
+
+
 
