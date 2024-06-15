@@ -1,0 +1,16 @@
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/bbdca7a2-0f6a-4fe9-be62-8341fd3cf2ed)
+Happy|Happy|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/092a3cd7-de94-473b-ae1e-8c574b1b5a60)
+Angry|Angry|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3f51e5dd-f733-45b6-b48f-1585b0c3841c)
+Distressed|Distressed|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/15feb996-5139-4faa-9561-edf1d24221ba)
+Think|Think|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/68f44f87-84c3-40ce-a8f4-1659974250e9)
+Cocky|Cocky|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ee1640b2-8e10-4104-bf3b-ba95ef8cfe21)
+Sad|Sad|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/43689e25-9d6a-4e5b-ab42-e8c2e9eeff3c)
+Seductive_1|Seductive_1|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/63d8df42-9109-4ee5-b000-f02e4632a3fc)
+Seductive_2|Seductive_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d23ba9e4-8c36-4134-b6fe-57dd97fce14c)
+Seductive_3|Seductive_3|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/791eab3c-ba23-4c8b-bc63-88efe906934d)
+Shocked_1|Shocked_1|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d806767b-6405-4f40-bd5c-e448cbb259c9)
+Shocked_2|Shocked_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7963ee9d-d9af-4738-8400-24ab33801db4)
+Eyeroll|Eyeroll|-|
+![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b6a81d7e-4251-4b6c-bc85-797ea5e18798)
