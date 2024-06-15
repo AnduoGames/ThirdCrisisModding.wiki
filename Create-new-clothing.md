@@ -1,4 +1,4 @@
-Clothing items are called Equipment in Third Crisis. To create a new item, You need to create a new instance of ModEquipment and then call it's Initialize method:
+Clothing items are called Apparel in Third Crisis. To create a new item, You need to create a new instance of ModEquipment and then call it's Initialize method:
 
 ```csharp
 new ModEquipment()
