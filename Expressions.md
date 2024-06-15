@@ -221,6 +221,15 @@ Crazy Hehehe|Crazy Hehehe|Crazy Hehehe|![image](https://github.com/AnduoGames/Th
 Crazy Relaxed|Crazy Relaxed|Crazy Relaxed|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e5906382-f1df-4adf-86ea-b002d25a005b)
 
 
+<h1>Evelyn</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/43651ac0-0861-4d6c-a12b-a7da3e0bca91)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/85e0a0c5-b5dd-449b-90a1-e0ce6be90f4f)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/9a6439e0-33a8-446f-9bd5-418fb0ee938b)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4f41f4c4-bde7-49f6-a6b6-03251a52c305)
+5|5|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/dff5fa35-5ea2-4ff1-96b2-ea7c6623f310)
 
 
 
