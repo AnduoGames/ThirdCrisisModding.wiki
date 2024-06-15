@@ -12,4 +12,4 @@ Here are some examples of what you can do:
 
 [Triggers](wiki/Triggers)
 
-[Perversion](wiki/Perversion)
+[Set / Get Perversion](wiki/Perversion)
