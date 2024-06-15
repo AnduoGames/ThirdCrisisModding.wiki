@@ -233,6 +233,97 @@ Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/
 
 
 
+<h1>HQ | SmartHen</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6e719c50-930c-482f-961e-8b018a67661b)
+Happy|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ee02d58d-8b69-48ce-9510-eecde2761875)
+Angry|Angry|Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/703bff2d-86b8-4bcb-b743-f5785046383f)
+Shocked|Shocked|Shocked|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d2f08f50-9407-4493-89ab-6f2b4050d5c4)
+Idle2|Idle2|Idle2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/665f0d23-9885-4ddb-aac6-866c7e306725)
+
+
+
+
+
+<h1>Karen</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/bc86e8d0-7d88-437c-80ed-32a08564fe81)
+02|02|02|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/1e9f2e5d-7d8f-47b0-b6a7-893d1bf4cf68)
+03|02|02|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/cc301c61-03c0-4d40-8f96-e06974647a6a)
+04|03|03|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/05517055-478f-436d-8cbc-9b72410071ee)
+05|04|04|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f0df7b3f-d6d8-4696-b452-32a4b36dfd8f)
+06|05|04|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3b302f03-f30d-4840-b433-82f2823df428)
+06|06|04|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/1298633c-9b0c-4045-ae78-9c33dfbef3eb)
+06|07|04|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ad12b6fc-d9b5-4e91-948e-3e24ffe8b717)
+
+
+
+
+<h1>Klaus</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Default|Default|Default|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/31d74d1e-de29-4e55-972c-b6771a68d22a)
+Angry|Angry|Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/89e19bfd-19a4-4dae-844b-51b5a7746ad1)
+Thinking|Thinking|Thinking|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4a55fd96-ac78-4d4b-89b8-1dfc16e44b4f)
+Happy|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4650ab95-33d8-4263-aa7e-46054988959b)
+Shocked|Shocked|Shocked|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f6615371-71bf-46b7-b0a9-27c2d5baad49)
+Annoyed|Annoyed|Annoyed|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/abecb388-62ba-4fb9-af13-d0de76407069)
+
+
+
+<h1>Lumber Rats | Healslut</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7ab98092-9a8f-41a4-994f-f3a0055b2e60)
+#2|#2|#2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d6bfca57-ad83-4c17-a064-b04670bf98ef)
+#3|#2|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6aa61c73-7888-46e4-a5a7-292a5cc104cf)
+#4|#2|#3![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e13b784c-49ae-4e66-bfa3-c58bd0080c0d)
+
+
+<h1>Lumber Rats | Squirter</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+#1|#1|#1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/bfd718c8-fe4f-47b8-af56-52f4fc59c045)
+#2|#2|#2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/db7cc59d-731c-4950-9b13-28858a21a78d)
+#3|#3|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8a210fbf-fbd7-4666-ae50-a70679fe00b8)
+#3|#4|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3979301b-567c-4f07-9c6d-37b69a596d68)
+Attack|Attack|Attack|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a1410efc-47f6-4aac-8a1f-98b92bff5599)
+Pain|Pain|Pain|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/17fac8a2-5259-4ee2-9960-2c8ae22d7562)
+Ahegao|Ahegao|Ahegao|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e2f7027a-95e3-4fc8-9c86-6d55b9cd2cfa)
+
+
+<h1>Lumber Rats | Flogger</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+#1|#1|#1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/2172371a-fc11-4e5a-922e-450537eba951)
+#2|#2|#2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ae2f06f9-a4d5-450e-b270-38da059fe31a)
+#3|#3|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/66ab053c-af2c-450c-b9b3-1b60280cc805)
+#4|#4|#4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/bdba9096-817a-40c8-83b9-accf6dbfc6d3)
+
+
+
+<h1>Lumber Rats | Shredder</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4a2d125c-d99e-4929-809b-b4b5aa65af60)
+#2|#2|#2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/09ac10dd-aed9-49a0-92be-ac54aab89068)
+#3|#3|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6d3ad9a9-d1ce-44a5-9339-8db03731b305)
+
+
+
+
+
+
+
 
 
 
