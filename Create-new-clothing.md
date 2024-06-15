@@ -35,4 +35,4 @@ Here is a template file for creating outfits for Jenna [Jenna_Outfit_Template.ps
 The preview image should be a small image of the item on transparent background as png, here is an example:
 ![PurpleCollarPreview](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/84173d6f-dbbc-4873-be4f-de6d93cdbadb)
 
-The actual Image that will be shown on Jenna needs to be in a 1:1 aspect ratio, we use 4000x4000 pixels. It should be only the item on transparent background. For an example, refer to the psd linked above.
+The actual Image that will be shown on Jenna needs to be in a 1:1 aspect ratio, we use 4000x4000 pixels. It should be only the item on transparent background as png. For an example, refer to the psd linked above.
