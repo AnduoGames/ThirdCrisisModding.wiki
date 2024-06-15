@@ -36,3 +36,7 @@ The preview image should be a small image of the item on transparent background 
 ![PurpleCollarPreview](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/84173d6f-dbbc-4873-be4f-de6d93cdbadb)
 
 The actual Image that will be shown on Jenna needs to be in a 1:1 aspect ratio, we use 4000x4000 pixels. It should be only the item on transparent background as png. For an example, refer to the psd linked above.
+
+
+Result:
+![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/0f6a3685-1de8-4d70-b32c-e30fefaa4f60)
