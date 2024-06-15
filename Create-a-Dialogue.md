@@ -1,3 +1,4 @@
+<h1>Creating a Dialogue</h1>
 Dialogues in Third Crisis are basically a List of Dialogue Lines.
 
 To create a Dialogue, you have to create at least one line first:
@@ -40,3 +41,45 @@ var newLine = new DialogueLine()
     NextID = "",
 };
 ```
+
+
+
+<h1>Choices</h1>
+A DialogueLine can have choices attached to it. If a DialogueLine has at least one choice attached, the NextID will be ignored.
+
+Choices usually lead to another lineID, this can be achieved by setting the choice's TargetID.
+
+```csharp
+var choice = new DialogueChoice()
+{
+    Text = "This choice will simply show another line from it's own dialogue",
+    TargetID = "line_3"
+};
+line.AddChoice(choice);
+``` 
+
+Alternatively, choices can also lead to a different Dialogue:
+```csharp
+var choice2 = new DialogueChoice()
+{
+    Text = "This choice will switch to another dialogue",
+    TargetID = "line_0",
+    TargetDialogue = anotherDialogueReference
+};
+line.AddChoice(choice2);
+```
+
+Yet another way to use choices is by having code executed when a choice is selected. To do this, you can use the OnChosen UnityEvent:
+```csharp
+
+var choice3 = new DialogueChoice()
+{
+   Text = "Choice 1"
+};
+choice3.OnChosen.AddListener(() => 
+{
+    Debug.Log("My choice was selected!"); 
+});
+line.AddChoice(choice3);
+```
+
