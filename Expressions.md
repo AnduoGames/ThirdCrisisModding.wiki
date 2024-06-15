@@ -161,6 +161,13 @@ Eyes|Mouth|Brows|Preview
 #5|#6|#5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/37f3dc3f-777d-4b6a-a117-e422f78973a0)
 
 
+<h1>Faine</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+0|0|0|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f3d5c4e0-faef-4e92-8fb8-c832471eb029)
+1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d68f2217-64dc-4c3a-bb3d-77ca79a86faa)
+2|2|2|
 
 
 
