@@ -203,6 +203,23 @@ Sad|Sad|Sad|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/638
 
 
 
+<h1>Slime Girl | Amy</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Default|Default|Default|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e1dcb7a3-3a3b-4ad0-9a78-70602a69794f)
+Sad|Sad|Sad|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/800ddf24-95dc-44f9-a519-a429c61b6297)
+Angry|Angry|Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4f33d085-dab1-4f30-837a-cc2513b3828e)
+Happy|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/1fd956cc-c3d5-4bac-b756-46fd1287b202)
+Hehe|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/27323330-c9c3-493f-b0db-eba9fb6ab4a3)
+Wondering|Wondering|Wondering|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f1021d77-d74f-45e0-8fa1-8745237efb8c)
+Ahego|Ahego|Ahego|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b10b6240-9902-42f5-8a71-044dd62d12a6)
+Lipbite|Lipbite|Lipbite|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/0a65f758-43c4-49d2-beab-584f88f5e32b)
+Crazy Sad|Crazy Sad|Crazy Sad|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/82c18245-0801-4d0a-9a25-bb479807249d)
+Crazy Angry|Crazy Angry|Crazy Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4e16a521-f945-460e-973f-c49ed83f9804)
+Crazy Hehehe|Crazy Hehehe|Crazy Hehehe|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/69e58e1c-a0fb-4c78-9f09-93af932cf210)
+Crazy Relaxed|Crazy Relaxed|Crazy Relaxed|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e5906382-f1df-4adf-86ea-b002d25a005b)
+
 
 
 
