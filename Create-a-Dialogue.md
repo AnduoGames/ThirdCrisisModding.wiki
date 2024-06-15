@@ -31,12 +31,12 @@ var expression = character.GetPresetExpressionID(PresetExpression.Idle);
 
 var newLine = new DialogueLine()
 {
-   LineID = "line_1",
-   Text = "Hey I'm Jenna!",
-   Character = character,
-   BrowExpression = expression,
-   EyeExpression = expression,
-   MouthExpression = expression
-   NextID = "",
+    LineID = "line_1",
+    Text = "Hey I'm Jenna!",
+    Character = character,
+    BrowExpression = expression,
+    EyeExpression = expression,
+    MouthExpression = expression
+    NextID = "",
 };
 ```
