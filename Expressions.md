@@ -89,6 +89,24 @@ Eyes|Mouth|Brows|Preview
 7|1|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7f7a5d73-f014-4f2a-a925-f1a47874df35)
 
 
+<h1>Arnold</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/9e69e33b-dc9d-43d3-898e-c7ae264657e1)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ddd97798-6e8f-4e0e-ac81-cc4febb1f071)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f43b1a30-4769-44b2-abc0-788d62d00141)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3c23646d-b2dd-4d0c-a880-7e1ff89c3ccc)
+5|5|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8a363861-cf06-4595-bb38-d186d174ca26)
+5|6|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d5e4dcf7-ea90-449f-9eda-0baba265cfc8)
+
+
+
+
+
+
+
+
 
 
 
