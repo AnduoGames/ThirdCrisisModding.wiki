@@ -1,3 +1,5 @@
+<h1>Jenna</h1>
+
 Eyes|Mouth|Brows|Preview
 ---|---|---|---
 Idle|Idle|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/bbdca7a2-0f6a-4fe9-be62-8341fd3cf2ed)
@@ -29,6 +31,37 @@ Rage|Rage|Rage|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/
 Seductive_4|Seductive_4|Seductive_4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ee5d9a4e-ce35-41de-89f0-27b7bb1af45f)
 Tired|Tired|Tired|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/23294465-8fa3-46da-98a6-0e16005b75d5)
 Troubled|Troubled|Troubled|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7aa3ea6d-46d4-4810-b558-11e6519e64e9)
+
+
+
+<h1>Jewel</h1>
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/424df82a-37f9-4f91-b3b9-771d023b6c5a)
+Happy|Happy|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/45b9a57d-71b2-4181-be5e-aaa8cad5bb9f)
+Angry|Angry|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/e089e3ad-4339-4166-a4bf-849b2dcc5401)
+Sad|Sad|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/dd8804d6-a643-4a8a-8bbf-20feceafa6a2)
+Seductive|Seductive|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/00fbdaa7-3fc0-4cfa-97a2-9d065e9123f7)
+Smirk|Smirk|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4789b29f-4471-4245-9045-f4e8a904591c)
+
+
+
+<h1>Rida</h1>
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/80bfa28d-f814-4272-ae30-60898c4b644f)
+Surprised|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/32b34720-ad29-41ba-9dfb-af171462a3be)
+Seductive|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/9c70b234-61f2-44cd-ac84-95f801129022)
+Horny|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/496f38c4-22d2-4b69-a342-4401b7c331bb)
+Happy|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/09e22da6-3d30-478b-9801-e6c50ac4a62f)
+Annoyed|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/2d8eca98-1325-4a1a-a896-f6cffaf898ce)
+Angry|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/cade871e-8e9b-4e11-988b-9226e28d8f9e)
+Ahegao|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/daf15ea5-b83d-4f67-b3e4-6b50c1fb3e40)
+
+
+
+
+
 
 
 
