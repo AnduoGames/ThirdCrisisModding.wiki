@@ -102,6 +102,46 @@ Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/
 
 
 
+<h1>Altin</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/83d462a6-9c80-4fb8-993f-ff77f9efa395)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b7af6d8b-544a-4d98-a138-5e55ca533cb5)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3569d153-c530-48b6-a5c0-3a3841658f79)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b4f8d70b-523f-4225-9689-c3c33e962448)
+5|5|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/890ec091-9d2c-45a3-b254-304dd6393df9)
+
+<h1>Sofie</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f12d4e97-fa45-4d80-a524-2b2fd7b09392)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/85586767-b341-4c3f-90ed-5bd4a0ec8f40)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b4546b8d-6858-4f08-aec1-a3625278a367)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/9492e8e3-1058-40ea-a8c4-fc346a79bb62)
+5|5|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a09f939e-c9c0-4d8e-81cf-0413d8ed1f0d)
+6|6|6|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3b1ace9c-556e-4870-abaa-2e90bc7d144c)
+7|7|7|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f16e7530-0aa0-45f1-8829-b44349960357)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
