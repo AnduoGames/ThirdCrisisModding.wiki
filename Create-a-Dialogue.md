@@ -13,19 +13,30 @@ var line = new DialogueLine()
 };
 ```
 
-You can then create a Dialogue. Dialogues are Scriptable Objects, which need to be created using `ScriptableObject.CreateInstance`.
+You can then create a Dialogue. Dialogues are Scriptable Objects, which need to be created using `ScriptableObject.CreateInstance`. Now, you can add lines to this dialogue and lastly play it.
 
 ```csharp
 var dialogue = ScriptableObject.CreateInstance<Dialogue>();
-```
-
-Now, you can add lines to this dialogue
-
-```csharp
 dialogue.Lines.Add(line);
+
+DialogueManager.StartDialogue(dialogue);
 ```
 
-Lastly, to play the dialogue:
+
+
+To make a character like Jenna show up in the dialogue, you need to give the line a Character Reference.
 ```csharp
-DialogueManager.StartDialogue(dialogue);
+var character = Character.Get("Jenna");
+var expression = character.GetPresetExpressionID(PresetExpression.Idle);
+
+var newLine = new DialogueLine()
+{
+   LineID = "line_1",
+   Text = "Hey I'm Jenna!",
+   Character = character,
+   BrowExpression = expression,
+   EyeExpression = expression,
+   MouthExpression = expression
+   NextID = "",
+};
 ```
