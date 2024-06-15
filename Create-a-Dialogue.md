@@ -83,3 +83,12 @@ choice3.OnChosen.AddListener(() =>
 line.AddChoice(choice3);
 ```
 
+To add a stat requirement (usually perversion) to a choice:
+```cs
+var choice = new DialogueChoice()
+{
+    Text = "A choice that requires Perversion to be at least 200",
+    StatAmount = 200,
+    StatID = "stat_perversion"
+};
+```
