@@ -18,4 +18,17 @@ Ahegao_New_1|Ahegao_New_1|-|![image](https://github.com/AnduoGames/ThirdCrisisMo
 Ahegao_New_2|Ahegao_New_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/19747ff8-935b-42d1-95e7-00e2deb7e4c3)
 Ahegao_New_3|Ahegao_New_3|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/da67fc94-7b7e-4f9f-9c4b-c0d355a51a1e)
 Stern|Stern|Stern|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6bf5b1c5-2ad0-4607-a527-33b211349724)
+Ahego3|Ahego3|Ahego3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a79f1965-80ab-4535-89d5-cfadfecd4406)
+Ahego4|Ahego4|Ahego4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/868910ce-d7b0-457f-81c1-87940d85de59)
+Ahego5|Ahego5|Ahego5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/9b5d43cc-5279-4a78-8af1-57d72b8e7157)
+Blank|Blank|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/51d5d557-fc92-4709-ae50-ee491f4d3117)
+Cry|Cry|Cry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/27db9499-2578-42a5-836f-ec1c931653f8)
+Drunk|Drunk|Drunk|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8493788b-8218-4a21-a380-a5b7389f7504)
+Pleased|Pleased|Pleased|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/95328198-4f0d-46e9-995d-8bebff280bd8)
+Rage|Rage|Rage|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a51a28c7-aee2-4ee8-9858-cd4f5fb33e7a)
+Seductive_4|Seductive_4|Seductive_4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/ee5d9a4e-ce35-41de-89f0-27b7bb1af45f)
+Tired|Tired|Tired|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/23294465-8fa3-46da-98a6-0e16005b75d5)
+Troubled|Troubled|Troubled|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7aa3ea6d-46d4-4810-b558-11e6519e64e9)
+
+
 
