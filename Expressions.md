@@ -80,8 +80,6 @@ Eyes|Mouth|Brows|Preview
 
 <h1>Lady</h1>
 
-(Logic name: `Lady`)
-
 Eyes|Mouth|Brows|Preview
 ---|---|---|---
 1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/5ac32844-cd7f-41a4-8f2a-d1947f1f1c78)
