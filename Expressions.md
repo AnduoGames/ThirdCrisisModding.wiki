@@ -62,7 +62,17 @@ Ahegao|-|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/6380
 
 
 
+<h1>Floria</h1>
 
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+01|03|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f0ace52b-05cb-484c-b8c0-d64be80b5975)
+01|01|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8f796e07-1203-43d1-b0f6-c8fa3fe8cb9f)
+03|02|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/22afafd2-09f8-4ad7-b58a-23bfff918713)
+02|04|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6c6ce52d-07f0-4fe4-b9be-69107db0b11e)
+05|05|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3c67f668-ea09-4b59-ae98-fd180013af5e)
+05|03|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/45c035cd-133b-48d1-b032-3eec345385fa)
+05|01|01|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3375e863-0f17-42fe-9362-18206c2f1dca)
 
 
 
