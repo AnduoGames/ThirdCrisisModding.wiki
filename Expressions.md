@@ -138,7 +138,27 @@ Eyes|Mouth|Brows|Preview
 
 
 
+<h1>Weber</h1>
 
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+0|0|0|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/96cebb7f-c779-4b5e-beac-eef142d8d20d)
+1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/58e4d0f3-2d07-494d-8b17-69711ad25c67)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b50dd166-e3fd-4c9e-a1bb-11446a9f632f)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a4757504-e067-45c3-abfa-416b4b98acec)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6c9985d2-02e9-46aa-9c2d-85b385020c8a)
+
+
+<h1>Pyra</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+#1|#1|#1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/58316a6e-846e-4e75-a915-85a1f642f6ce)
+#2|#2|#2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/852be3eb-7a20-4516-8d27-a2ed7284e5d2)
+#3|#3|#3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/0803532d-c993-486f-a1bc-b8d7269dd9a2)
+#4|#4|#4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/c3e5a215-2ec4-4bb8-9281-11005159809f)
+#5|#5|#5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/2081f6c1-18aa-422a-b75e-b5480fa26c4f)
+#5|#6|#5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/37f3dc3f-777d-4b6a-a117-e422f78973a0)
 
 
 
