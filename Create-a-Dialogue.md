@@ -41,6 +41,7 @@ var newLine = new DialogueLine()
     NextID = "",
 };
 ```
+Note that the PresetExpression only holds a few expressions while many more are available. You can find all of them [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Expressions).
 
 
 
