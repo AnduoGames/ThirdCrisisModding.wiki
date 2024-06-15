@@ -1,3 +1,5 @@
+Below you can find all Characters and their expressions. If a field is left empty, it is covered by another field to the left of it. Often the eyes also contain the Brows.
+
 <h1>Jenna</h1>
 
 Eyes|Mouth|Brows|Preview
