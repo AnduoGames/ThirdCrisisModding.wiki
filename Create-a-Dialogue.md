@@ -9,7 +9,7 @@ var line = new DialogueLine()
     Text = "Hey I'm a modded Dialogue!",
     Speaker = "Test Speaker",
     TextColor = Color.white,
-    NextID = ""
+    NextID = "" //Add the LineID of another line here to have lines play in order
 };
 ```
 
@@ -23,4 +23,9 @@ Now, you can add lines to this dialogue
 
 ```csharp
 dialogue.Lines.Add(line);
+```
+
+Lastly, to play the dialogue:
+```csharp
+DialogueManager.StartDialogue(dialogue);
 ```
