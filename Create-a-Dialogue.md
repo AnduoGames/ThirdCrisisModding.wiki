@@ -43,7 +43,7 @@ var newLine = new DialogueLine()
 ```
 Note that the PresetExpression only holds a few expressions while many more are available. You can find all of them [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Expressions).
 
-For a list of all available Characters, see [here](wiki/List-of-all-Characters).
+For a list of all available Characters, see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/List-of-all-Characters).
 
 
 
