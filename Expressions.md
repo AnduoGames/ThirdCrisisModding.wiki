@@ -169,9 +169,23 @@ Eyes|Mouth|Brows|Preview
 ---|---|---|---
 0|0|0|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/f3d5c4e0-faef-4e92-8fb8-c832471eb029)
 1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d68f2217-64dc-4c3a-bb3d-77ca79a86faa)
-2|2|2|
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6b03a841-150e-44f5-868a-650fe2ca06e7)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3eb9e7b4-fe3c-453b-98b8-25e7d2deaabd)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7896fb41-a762-4733-8738-368dde0a94a1)
 
-Lol I am blocked by github because I did too many Uploads...
+
+
+<h1>Ava</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/8c01fc3d-ae14-4e53-ae88-be4bf12d0eb3)
+Happy|Happy|Happy|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/800e9094-8741-4816-8d89-9c68d977c090)
+Sad|Sad|Sad|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6c91a156-51a7-4992-9774-00b116558326)
+Angry|Angry|Angry|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6b31066d-38c4-4f4f-82fe-d12f3fe48b71)
+Surprised|Surprised|Surprised|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4e5fe501-87e8-4965-804f-6641dd2b32f9)
+Ahegao|Ahegao|Ahegao|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/14ece5ff-c611-412c-97b0-19aa8f3569ba)
+Flirty|Flirty|Flirty|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/835b781d-619a-4d96-803e-cba6ca8dce9d)
 
 
 
