@@ -9,3 +9,5 @@ Here are some examples of what you can do:
 [Saving / Loading Variables with SaveKeys](wiki/SaveKeys)
 
 [Interactables](wiki/Interactables)
+
+[Triggers](wiki/Triggers)
