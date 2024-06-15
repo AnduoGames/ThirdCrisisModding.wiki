@@ -28,3 +28,11 @@ var item = Item.Create<Apparel>("Modded Purple Collar");
 // Give the new item to Jenna, Autoequip it and play a dialogue announcing she received it.
 GiveItems.GiveToCharacter(Character.Get("Jenna"), true, true, item);
 ```
+
+
+Here is a template file for creating outfits for Jenna [Jenna_Outfit_Template.psd](https://github.com/AnduoGames/ThirdCrisisModding/blob/main/Jenna_Outfit_Template.psd)
+
+The preview image should be a small image of the item on transparent background as png, here is an example:
+![PurpleCollarPreview](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/84173d6f-dbbc-4873-be4f-de6d93cdbadb)
+
+The actual Image that will be shown on Jenna needs to be in a 1:1 aspect ratio, we use 4000x4000 pixels. It should be only the item on transparent background. For an example, refer to the psd linked above.
