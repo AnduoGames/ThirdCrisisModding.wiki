@@ -126,6 +126,15 @@ Idle|Idle|Idle|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/
 
 
 
+<h1>Liedryn</h1>
+
+Eyes|Mouth|Brows|Preview
+---|---|---|---
+1|1|1|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/4364a564-b2c4-4a51-b481-2aa9b25f2f32)
+2|2|2|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7217a05f-cecc-4a66-b9ec-1b2e339a06fe)
+3|3|3|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/80cf7273-51a4-48ff-8ba6-0423c4a296f6)
+4|4|4|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/cf32c573-87a7-4c0f-b67a-74b415d8eec1)
+5|5|5|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/a006308b-9a05-40cf-b6ff-2d6e380cc001)
 
 
 
