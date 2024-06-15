@@ -12,5 +12,10 @@ Seductive_2|Seductive_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModd
 Seductive_3|Seductive_3|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/791eab3c-ba23-4c8b-bc63-88efe906934d)
 Shocked_1|Shocked_1|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/d806767b-6405-4f40-bd5c-e448cbb259c9)
 Shocked_2|Shocked_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/7963ee9d-d9af-4738-8400-24ab33801db4)
-Eyeroll|Eyeroll|-|
-![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b6a81d7e-4251-4b6c-bc85-797ea5e18798)
+Eyeroll|Eyeroll|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/b6a81d7e-4251-4b6c-bc85-797ea5e18798)
+Ahegao|Ahegao|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/c48cd3b8-aeb2-4794-bb51-06a122a61e42)
+Ahegao_New_1|Ahegao_New_1|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/39f1d54c-4258-4e63-8f27-5b64664732ad)
+Ahegao_New_2|Ahegao_New_2|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/19747ff8-935b-42d1-95e7-00e2deb7e4c3)
+Ahegao_New_3|Ahegao_New_3|-|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/da67fc94-7b7e-4f9f-9c4b-c0d355a51a1e)
+Stern|Stern|Stern|![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/6bf5b1c5-2ad0-4607-a527-33b211349724)
+
