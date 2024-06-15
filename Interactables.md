@@ -2,6 +2,8 @@ Interactables are colliders that Jenna can Interact with when standing next to t
 
 ```csharp
 var interactableGameObject = new GameObject();
+// Set the position of the Interaction
+interactableGameObject.transform.position = new Vector3(10f, 3f);
 
 var boxCollider = interactableGameObject.AddComponent<BoxCollider>();
 // Set the size to 1 by 1 meter.
