@@ -29,13 +29,9 @@ You can hook into a few events on Stats. Globally, you can listen for any Stat's
 ```csharp
 Stat.OnStatValueChanged.AddListener((info) =>
 {
-    Stat.OnStatValueChanged.AddListener((info) =>
+    if(info.Stat.ID == "stat_unique_modded_stat_name")
     {
-        if(info.Stat.ID == "stat_unique_modded_stat_name")
-        {
-            Debug.Log("My stat was changed by " + info.Difference);
-            
-        }
-    });
-}
+        Debug.Log("My stat was changed by " + info.Difference);
+    }
+});
 ```
