@@ -17,3 +17,5 @@ Here are some examples of what you can do:
 [Add NPC's to a level](wiki/NPCs)
 
 [Add new Outfits](wiki/Create-new-clothing)
+
+[Add custom Stats](wiki/Custom-Stats)
