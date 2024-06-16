@@ -92,6 +92,7 @@ var choice = new DialogueChoice()
 {
     Text = "A choice that requires Perversion to be at least 200",
     StatAmount = 200,
-    StatID = "stat_perversion"
+    StatID = "stat_perversion",
+    CharacterToCheck = Character.Get("Jenna")
 };
 ```
