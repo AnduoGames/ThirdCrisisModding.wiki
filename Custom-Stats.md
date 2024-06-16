@@ -1,3 +1,5 @@
+<h1>Adding a custom Stat</h1>
+
 Every character has stats. By default, the game assigns each character 12 stats that we hardcoded. You can add stats on top of that to specific characters yourself:
 
 ```csharp
@@ -21,18 +23,19 @@ jenna.GetStat(stat.ID).BaseValue = 20;
 
 ![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/af03e1bc-1e5f-4da6-8b21-b962f40e4050)
 
-#Stat Events
+<h1>Stat Events</h1>
+
 You can hook into a few events on Stats. Globally, you can listen for any Stat's value changing:
 ```csharp
 Stat.OnStatValueChanged.AddListener((info) =>
 {
-Stat.OnStatValueChanged.AddListener((info) =>
-{
-    if(info.Stat.ID == "stat_unique_modded_stat_name")
+    Stat.OnStatValueChanged.AddListener((info) =>
     {
-        Debug.Log("My stat was changed by " + info.Difference);
-        
-    }
-});
+        if(info.Stat.ID == "stat_unique_modded_stat_name")
+        {
+            Debug.Log("My stat was changed by " + info.Difference);
+            
+        }
+    });
 }
 ```
