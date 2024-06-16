@@ -35,3 +35,11 @@ Stat.OnStatValueChanged.AddListener((info) =>
     }
 });
 ```
+
+Stats also have instanced Eventlisteners:
+```csharp
+Character.Get("Jenna").GetStat("stat_perversion").OnValueChanged.AddListener((info) =>
+{
+    Debug.Log("Jenna's perversion changed to " + info.NewAmount);
+});
+```
