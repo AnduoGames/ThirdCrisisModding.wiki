@@ -18,3 +18,5 @@ stat.AddToCharacter(jenna);
 // Set a default value
 jenna.GetStat(stat.ID).BaseValue = 20;
 ```
+
+![image](https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/3cf95364-b393-46f5-924d-76c9c563e773)
