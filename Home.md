@@ -19,3 +19,5 @@ Here are some examples of what you can do:
 [Add new Outfits](wiki/Create-new-clothing)
 
 [Add custom Stats](wiki/Custom-Stats)
+
+[Start a Combat](wiki/Combat)
