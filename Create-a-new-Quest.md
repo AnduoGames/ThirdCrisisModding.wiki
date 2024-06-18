@@ -22,7 +22,7 @@ MissionContainer.AddTaskToLookup(moddedTask1);
 ```
 
 
-Once this is done, you can start the mission and add your task to it:
+Once this is done, you can start the cached mission and add your cached task to it:
 ```csharp
 var missionInstance = NewMission.StartMissionByID("MY_UNIQUE_MODDED_MISSION_ID");
 missionInstance.StartTask("MY_UNIQUE_MODDED_TASK_ID_1");
