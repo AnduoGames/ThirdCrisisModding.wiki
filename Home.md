@@ -21,3 +21,5 @@ Here are some examples of what you can do:
 [Add custom Stats](wiki/Custom-Stats)
 
 [Start a Combat](wiki/Combat)
+
+[Add custom Quests](wiki/Create-a-new-Quest)
