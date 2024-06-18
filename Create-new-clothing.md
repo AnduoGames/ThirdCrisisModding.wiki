@@ -1,6 +1,7 @@
 Clothing items are called Apparel in Third Crisis. To create a new item, You need to create a new instance of ModEquipment and then call it's Initialize method:
 
 ```csharp
+// Ensure this initialize all is happening during your OnModLoaded Method, to ensure save/load works.
 new ModEquipment()
 {
     Name = "Modded Purple Collar",
