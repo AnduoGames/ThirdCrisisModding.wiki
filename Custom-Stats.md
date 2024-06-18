@@ -11,6 +11,9 @@ var stat = new Stat()
     DisplayColor = Color.magenta
 };
 
+// Add the stat to the global pool of stats. Do this during the OnModInitialized method call.
+stat.Initialize();
+
 // Get Jennas Character
 var jenna = Character.Get("Jenna");
 
