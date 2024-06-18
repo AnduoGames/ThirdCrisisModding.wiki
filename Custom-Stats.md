@@ -11,7 +11,7 @@ var stat = new Stat()
     DisplayColor = Color.magenta
 };
 
-// Add the stat to the global pool of stats. Do this during the OnModInitialized method call.
+// Add the stat to the global pool of stats. Do this during the OnModInitialized method call. Required to have the stat persist saving and loading.
 stat.Initialize();
 
 // Get Jennas Character
