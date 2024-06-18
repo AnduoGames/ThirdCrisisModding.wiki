@@ -13,8 +13,8 @@ moddedMission.ID = "MY_UNIQUE_MODDED_MISSION_ID";
 var moddedTask1 = ScriptableObject.CreateInstance<NewTask>();
 moddedTask1.DefaultDisplayName = this.DefaultDisplayName;
 moddedTask1.name = this.name;
-moddedTask1.ID = "MY_UNIQUE_MODDED_TASK_ID_1";
 moddedTask1.TargetCharacter = Character.Get("Jewel");
+moddedTask1.ID = "MY_UNIQUE_MODDED_TASK_ID_1";
 
 // Add both Mission and Task to the cache
 MissionContainer.AddMissionToLookup(moddedMission);
