@@ -1,6 +1,6 @@
 Quests are called Missions in Third Crisis. Due to having re-written our Mission System, the currently used mission system in Third Crisis is called <b>New</b>Mission.
 
-To enable saving and loading of missions, all missions and tasks need to have a template saved in a cache. This should be done first.
+To enable saving and loading of missions, all missions and tasks need to have a template saved in a cache. This should be done in the OnModLoaded method.
 
 ```csharp
 // Create the Template Mission
@@ -19,4 +19,11 @@ moddedTask1.ID = "MY_UNIQUE_MODDED_TASK_ID_1";
 // Add both Mission and Task to the cache
 MissionContainer.AddMissionToLookup(moddedMission);
 MissionContainer.AddTaskToLookup(moddedTask1);
+```
+
+
+Once this is done, you can start the mission and add your task to it:
+```csharp
+var missionInstance = NewMission.StartMissionByID("MY_UNIQUE_MODDED_MISSION_ID");
+missionInstance.StartTask("MY_UNIQUE_MODDED_TASK_ID_1");
 ```
