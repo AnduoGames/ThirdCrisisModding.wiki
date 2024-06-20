@@ -16,8 +16,8 @@ moddedTask1.TargetCharacter = Character.Get("Jewel");
 moddedTask1.name = "MY_UNIQUE_MODDED_TASK_ID_1";
 
 // Add both Mission and Task to the cache
-MissionContainer.AddMission(moddedMission);
-MissionContainer.AddTask(moddedTask1);
+MissionContainer.AddMissionToLookup(moddedMission);
+MissionContainer.AddTaskToLookup(moddedTask1);
 ```
 
 
