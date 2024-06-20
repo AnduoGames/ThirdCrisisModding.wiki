@@ -30,6 +30,6 @@ missionInstance.StartTask("MY_UNIQUE_MODDED_TASK_ID_1");
 
 From here, you can set task completion at any point in the code:
 ```csharp
-var activeTask = missionInstance.StartTask("MY_UNIQUE_MODDED_TASK_ID_1");
+var activeTask = missionInstance.GetTasksByID("MY_UNIQUE_MODDED_TASK_ID_1").First();
 activeTask.Completion = TaskCompletion.Complete;
 ```
