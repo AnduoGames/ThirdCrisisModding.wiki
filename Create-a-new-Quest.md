@@ -17,8 +17,8 @@ moddedTask1.TargetCharacter = Character.Get("Jewel");
 moddedTask1.ID = "MY_UNIQUE_MODDED_TASK_ID_1";
 
 // Add both Mission and Task to the cache
-MissionContainer.AddMissionToLookup(moddedMission);
-MissionContainer.AddTaskToLookup(moddedTask1);
+MissionContainer.AddMission(moddedMission);
+MissionContainer.AddTask(moddedTask1);
 ```
 
 
@@ -33,6 +33,7 @@ From here, you can set task completion at any point in the code:
 ```csharp
 // There could be multiples of the same mission, so we get a List of NewMissions here.
 var activeMission = NewMission.GetMissionsByID("MY_UNIQUE_MODDED_MISSION_ID").First();
-var activeTask = activeMission.GetTasksByID("MY_UNIQUE_MODDED_TASK_ID_1").First();
+var activeTask = activeMission.StartTask("MY_UNIQUE_MODDED_TASK_ID_1").First();
+
 activeTask.Completion = TaskCompletion.Complete;
 ```
