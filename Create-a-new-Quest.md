@@ -6,15 +6,14 @@ To enable saving and loading of missions, all missions and tasks need to have a 
 // Create the Template Mission
 var moddedMission = ScriptableObject.CreateInstance<NewMission>();
 moddedMission.DisplayName = "Modded Mission Display Name";
-moddedMission.Description = "Modded Mission Description;
-moddedMission.ID = "MY_UNIQUE_MODDED_MISSION_ID";
+moddedMission.Description = "Modded Mission Description";
+moddedMission.name = "MY_UNIQUE_MODDED_MISSION_ID";
 
 // Create the Template Task
 var moddedTask1 = ScriptableObject.CreateInstance<NewTask>();
-moddedTask1.DefaultDisplayName = this.DefaultDisplayName;
-moddedTask1.name = this.name;
+moddedTask1.DefaultDisplayName = "Modded Task Display Name";
 moddedTask1.TargetCharacter = Character.Get("Jewel");
-moddedTask1.ID = "MY_UNIQUE_MODDED_TASK_ID_1";
+moddedTask1.name = "MY_UNIQUE_MODDED_TASK_ID_1";
 
 // Add both Mission and Task to the cache
 MissionContainer.AddMission(moddedMission);
