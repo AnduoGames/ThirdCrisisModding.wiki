@@ -4,7 +4,7 @@ To load a png into the game, use the SpriteResolver on your instanced manifest:
 ```csharp
 var sprite = manifest.SpriteResolver.Resolve("test.png");
 ```
-The path to the png is a local path from your manifest.json. If your file was in a folder called Sprites, use "Sprites\\test.png".
+The path to the png is a local path from your manifest.json. If your file was in a folder called Sprites, use "Sprites\\\\test.png".
 
 <h1>Displaying in Game</h1>
 
