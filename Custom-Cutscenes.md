@@ -7,7 +7,12 @@ In order to access Timeline namespaces, you need to add 3 dll's to your mod proj
 
 <h1>Creating a Cutscene</h1>
 
-Cutscenes in Third Crisis use Unity's Timeline feature. To create a modded Cutscene, you have to create such a Timeline and all the required data for it like Tracks and Clips. Below is an example for a cutscene that will move Jenna up and down.
+Cutscenes in Third Crisis use Unity's Timeline feature. To create a modded Cutscene, you have to create such a Timeline and all the required data for it like Tracks and Clips. 
+
+This is what the Timeline window looks like in the Unity Editor:
+<img width="762" alt="Unity_iTZcZnM7K9" src="https://github.com/AnduoGames/ThirdCrisisModding/assets/63800758/41fe3e9d-40c6-4c88-9d8e-f11cce6a806a">
+
+Since we do not have access to the Unity Editor in the modding environment, we need to add Timelines via code. Below is an example for a cutscene that will move Jenna up and down.
 ```csharp
 private void CreateCutscene()
 {
