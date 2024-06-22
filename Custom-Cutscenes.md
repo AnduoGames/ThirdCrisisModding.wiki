@@ -1,0 +1,41 @@
+<h1>Creating a Cutscene</h1>
+
+Cutscenes in Third Crisis use Unity's Timeline feature. To create a modded Cutscene, you have to create such a Timeline and all the required data for it like Tracks and Clips. Below is an example for a cutscene that will move Jenna up and down.
+```csharp
+private void CreateCutscene()
+{
+    // director handles play / stop / pause
+    var director = new GameObject().AddComponent<PlayableDirector>();
+    director.playOnAwake = false;
+
+    // timeline holds all tracks
+    var timeline = ScriptableObject.CreateInstance<TimelineAsset>();
+    director.playableAsset = timeline;
+
+    // tracks hold clips. Clips are what actually do things in cutscenes.
+    var jennaTrack = timeline.CreateTrack<AnimationTrack>("Jenna");
+    // move Jenna in clips
+    jennaTrack.CreateClip(AddMovement(new Vector2(0f, 0f), new Vector2(5f, 9f), 8f));
+    jennaTrack.CreateClip(AddMovement(new Vector2(5f, 9f), new Vector2(2f, 0f), 5f));
+    var jenna = Entity.GetPlayer<PlayerController>().GetComponent<Animator>();
+    director.SetGenericBinding(jennaTrack, jenna);
+
+    // The InitCutscene Clip creates the black bars and disables player input.
+    var initTrack = timeline.CreateTrack<PlayableTrack>("Init");
+    initTrack.CreateClip<InitCutscene>();
+    director.SetGenericBinding(initTrack, director.gameObject);
+
+    director.Play();
+}
+
+// Just a helper method to create a movement AnimationClip
+private AnimationClip AddMovement(Vector2 start, Vector2 end, float duration)
+{
+    var clip = new AnimationClip();
+    var curveX = AnimationCurve.Linear(0f, start.x, duration, end.x);
+    clip.SetCurve("", typeof(Transform), "localPosition.x", curveX);
+    var curveY = AnimationCurve.Linear(0f, start.y, duration, end.y);
+    clip.SetCurve("", typeof(Transform), "localPosition.y", curveY);
+    return clip;
+}
+```
