@@ -1,3 +1,10 @@
+<h1>Prerequisites</h1>
+In order to access Timeline namespaces, you need to add 3 dll's to your mod project's references:
+
+* UnityEngine.AnimationModule.dll
+* UnityEngine.DirectorModule.dll
+* Unity.Timeline.dll
+
 <h1>Creating a Cutscene</h1>
 
 Cutscenes in Third Crisis use Unity's Timeline feature. To create a modded Cutscene, you have to create such a Timeline and all the required data for it like Tracks and Clips. Below is an example for a cutscene that will move Jenna up and down.
