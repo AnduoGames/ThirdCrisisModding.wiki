@@ -1,3 +1,5 @@
+<h1>Start a Combat</h1>
+
 To start a combat, you need to create the enemies, setup the required combat data and create a CombatStarter component on a new GameObject:
 
 ```csharp
@@ -36,4 +38,12 @@ Asuna.NewCombat.Combat.OnCombatEnd.AddSingleTimeListener(result =>
         Debug.Log("Player won the fight!");
     }
 });
+```
+
+<h1>Set a Characters Faction</h1>
+
+To set the Faction of a Character, the easiest way is to get a Character who is already in the Faction you want and assign it from there:
+```csharp
+var jewel = CharacterHandler.Create(Character.Get("Jewel"));
+jewel.Character.SetOverrideFaction(Character.Get("Wildfire").Faction);
 ```
