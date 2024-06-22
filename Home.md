@@ -27,3 +27,5 @@ Here are some examples of what you can do:
 [Add custom Journal Entries](wiki/Custom-Journal-Entries)
 
 [Transition to another Level](wiki/Level-Transitions)
+
+[Create Cutscenes](wiki/Custom-Cutscenes)
