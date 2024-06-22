@@ -25,3 +25,5 @@ Here are some examples of what you can do:
 [Add custom Quests](wiki/Create-a-new-Quest)
 
 [Add custom Journal Entries](wiki/Custom-Journal-Entries)
+
+[Transition to another Level](wiki/Level-Transitions)
