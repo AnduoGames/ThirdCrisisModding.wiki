@@ -70,3 +70,31 @@ var waitForDialogue = dialogueTrack.CreateClip<WaitForEndOfDialogue>();
 waitForDialogue.start = 6f;
 waitForDialogue.duration = 0.5f;
 ```
+
+
+<h1>Camera Movement</h1>
+
+```csharp
+var cameraTrack = timeline.CreateTrack<AnimationTrack>("Camera");
+var cameraClip = new AnimationClip();
+
+// Set the FollowUnit script to disabled. This unlocks the Camera from Jenna
+var disabledFollow = new AnimationCurve(new Keyframe[] { new Keyframe(0f, 0f) });
+cameraClip.SetCurve("", typeof(FollowUnit), "m_Enabled", disabledFollow);
+
+// Move the Camera
+var xCurve = AnimationCurve.EaseInOut(0f, 0f, 5f, 4f);
+cameraClip.SetCurve("", typeof(Transform), "localPosition.x", xCurve);
+var yCurve = AnimationCurve.EaseInOut(0f, 0f, 4f, 5f);
+cameraClip.SetCurve("", typeof(Transform), "localPosition.y", yCurve);
+
+// Zoom the Camera
+var zoomCurve = AnimationCurve.EaseInOut(0f, 5.5f, 8f, 3f);
+cameraClip.SetCurve("Main Camera", typeof(Camera), "orthographic size", zoomCurve);
+
+cameraTrack.CreateClip(cameraClip);
+director.SetGenericBinding(cameraTrack, FollowUnit.Instance.gameObject);
+
+// Once the cutscene is done, make the camera follow Jenna again
+director.stopped += x => FollowUnit.Instance.enabled = true;
+```
