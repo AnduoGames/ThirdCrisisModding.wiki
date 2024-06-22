@@ -39,3 +39,22 @@ private AnimationClip AddMovement(Vector2 start, Vector2 end, float duration)
     return clip;
 }
 ```
+
+
+<h1>Play Dialogue in Cutscene</h1>
+
+Cutscenes can also play Dialogues and wait for their completion:
+```csharp
+// Create a playableTrack to hold the clips
+var dialogueTrack = timeline.CreateTrack<PlayableTrack>("Dialogue");
+// This clip starts the Dialogue
+var playDialogue = dialogueTrack.CreateClip<PlayDialogue>();
+playDialogue.start = 5f;
+playDialogue.duration = 0.5f;
+((PlayDialogue)playDialogue.asset).Dialogue = GenerateDialogue();
+
+// This clip pauses the Director until the Dialogue is completed.
+var waitForDialogue = dialogueTrack.CreateClip<WaitForEndOfDialogue>();
+waitForDialogue.start = 6f;
+waitForDialogue.duration = 0.5f;
+```
