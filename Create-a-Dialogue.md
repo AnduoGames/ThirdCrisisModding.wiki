@@ -45,6 +45,7 @@ Note that the PresetExpression only holds a few expressions while many more are 
 
 For a list of all available Characters, see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/List-of-all-Characters).
 
+To add custom image like a nsfw scene to a line, please see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Adding-custom-Sprites#displaying-in-dialogue).
 
 
 <h1>Choices</h1>
@@ -96,5 +97,3 @@ var choice = new DialogueChoice()
     CharacterToCheck = Character.Get("Jenna")
 };
 ```
-
-To add custom images to dialogues, please see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Adding-custom-Sprites#displaying-in-dialogue).
