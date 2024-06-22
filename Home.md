@@ -23,3 +23,5 @@ Here are some examples of what you can do:
 [Start a Combat](wiki/Combat)
 
 [Add custom Quests](wiki/Create-a-new-Quest)
+
+[Add custom Journal Entries](wiki/Custom-Journal-Entries)
