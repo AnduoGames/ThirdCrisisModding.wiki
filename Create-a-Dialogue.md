@@ -96,3 +96,5 @@ var choice = new DialogueChoice()
     CharacterToCheck = Character.Get("Jenna")
 };
 ```
+
+To add custom images to dialogues, please see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Adding-custom-Sprites#displaying-in-dialogue).
