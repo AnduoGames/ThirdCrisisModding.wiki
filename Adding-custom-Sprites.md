@@ -22,7 +22,7 @@ spriteRenderer.transform.localScale = new Vector3(0.5f, 0.5f);
 spriteRenderer.transform.eulerAngles = new Vector3(0f, 0f, 20f);
 ```
 
-Note that the SpriteResolver already handles caching. Calling the Resolve method twice, does not load the image twice and instead returns the cached Sprite.
+Note that the SpriteResolver already handles caching. Calling the Resolve method with the same path twice, does not load the image twice and instead returns the cached Sprite.
 
 
 <h1>Displaying in Dialogue</h1>
