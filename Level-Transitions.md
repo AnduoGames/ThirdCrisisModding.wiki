@@ -1,3 +1,13 @@
+<h1>Transition to a new Level</h1>
+
+Loading into a new level is just one line of code:
+```csharp
+// Use the Logical Name of a Level.
+LevelTransition.Instance.ToLevel("Bar");
+```
+
+<h1>List of all Levels</h1>
+
 Logical Name | Display Name
 --- | ---
 AgeCheck | N/A
