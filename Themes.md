@@ -1,3 +1,4 @@
+# Setting Themes
 Themes in Third Crisis change UI colors and images at runtime. A prime example of this being used in Third Crisis is during one of the endings (can you guess which one?).
 
 The default theme is the Airship theme, but there are two other themes available to pick from!
