@@ -9,6 +9,12 @@ There are two ways to create a Dialogue: With the in-game editor or with code.
 
 [Dialogue editor demo.webm](https://github.com/user-attachments/assets/7b8d43be-a5d1-41e5-9c30-812fa9629a68)
 
+Now with your dialogue created, you just need to save it. Once you do that, you can load it through your mod like so:
+```csharp
+var dialogue = DialogueIngameEditor.LoadDialogue("Dialogue\\myDialogue.dialogue");
+
+DialogueManager.StartDialogue(dialogue);
+```
 
 <h2>In code</h2>
 To create a Dialogue, you have to create at least one line first:
