@@ -1,6 +1,16 @@
 <h1>Creating a Dialogue</h1>
 Dialogues in Third Crisis are basically a List of Dialogue Lines.
 
+There are two ways to create a Dialogue: With the in-game editor or with code.
+
+<h2>Dialogue Editor</h2>
+![ThirdCrisis_XkJqZjaof5](https://github.com/user-attachments/assets/2f9eb68f-1d62-4a9c-a831-bf5986ad22a6)
+
+The editor is the easiest way to create a Dialogue.
+
+First step is to create a new Dialogue by pressing the New Dialogue button. This will start a new dialogue that you can then edit.
+
+<h2>In code</h2>
 To create a Dialogue, you have to create at least one line first:
 
 ```csharp
