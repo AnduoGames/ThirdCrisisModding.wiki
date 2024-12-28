@@ -7,9 +7,8 @@ There are two ways to create a Dialogue: With the in-game editor or with code.
 
 <img width="762" alt="Unity_iTZcZnM7K9" src="https://github.com/user-attachments/assets/16a976ee-619b-4e10-8b59-fb38593dfe0f">
 
-The editor is the easiest way to create a Dialogue.
+[Dialogue editor demo.webm](https://github.com/user-attachments/assets/7b8d43be-a5d1-41e5-9c30-812fa9629a68)
 
-First step is to create a new Dialogue by pressing the New Dialogue button. This will start a new dialogue that you can then edit.
 
 <h2>In code</h2>
 To create a Dialogue, you have to create at least one line first:
