@@ -4,7 +4,9 @@ Dialogues in Third Crisis are basically a List of Dialogue Lines.
 There are two ways to create a Dialogue: With the in-game editor or with code.
 
 <h2>Dialogue Editor</h2>
-![ThirdCrisis_XkJqZjaof5](https://github.com/user-attachments/assets/16a976ee-619b-4e10-8b59-fb38593dfe0f)
+![](https://github.com/user-attachments/assets/5a5c76f8-b1ee-4e6d-af41-6e351944701d)
+![ThirdCrisis_XkJqZjaof5](https://github.com/user-attachments/assets/5a5c76f8-b1ee-4e6d-af41-6e351944701d)
+
 
 The editor is the easiest way to create a Dialogue.
 
