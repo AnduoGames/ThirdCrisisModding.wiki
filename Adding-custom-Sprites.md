@@ -27,7 +27,7 @@ Note that the SpriteResolver already handles caching. Calling the Resolve method
 
 <h1>Displaying in Dialogue</h1>
 
-To show an image in a dialogue, it needs to be resolved as an ANResource. A ANResource is a [resource](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.html)with extra logic to load and unload it from memory. In modded ANResourceSprites however, this loading and unloading logic is disabled, sprites will always be loaded when created this way.
+To show an image in a dialogue, it needs to be resolved as an ANResource. An ANResource is a [resource](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.html) with extra logic to load and unload it from memory. In modded ANResourceSprites however, this loading and unloading logic is disabled, sprites will always be loaded when created this way.
 ```csharp
 // load the image as a resource
 var resource = manifest.SpriteResolver.ResolveAsResource("Sprites\\test.png");
