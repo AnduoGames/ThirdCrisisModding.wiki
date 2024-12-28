@@ -17,7 +17,7 @@ DialogueManager.StartDialogue(dialogue);
 ```
 
 <h2>In code</h2>
-To create a Dialogue, you have to create at least one line first:
+To create a Dialogue programatically, you have to create at least one line first:
 
 ```csharp
 var line = new DialogueLine()
