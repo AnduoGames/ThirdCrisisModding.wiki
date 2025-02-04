@@ -5,6 +5,8 @@ There are two ways to create a Dialogue: With the in-game editor or with code.
 
 <h2>Dialogue Editor</h2>
 
+To open the ingame editor, go to the game options tab and enable the dialogue editor using the checkbox.
+
 <img width="762" alt="Unity_iTZcZnM7K9" src="https://github.com/user-attachments/assets/16a976ee-619b-4e10-8b59-fb38593dfe0f">
 
 [Dialogue editor demo.webm](https://github.com/user-attachments/assets/7b8d43be-a5d1-41e5-9c30-812fa9629a68)
