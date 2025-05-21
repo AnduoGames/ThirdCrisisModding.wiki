@@ -65,6 +65,7 @@ For a list of all available Characters, see [here](https://github.com/AnduoGames
 
 To add custom image like a nsfw scene to a line, please see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Adding-custom-Sprites#displaying-in-dialogue).
 
+To add animated sex scenes to dialogues, see [here](https://github.com/AnduoGames/ThirdCrisisModding/wiki/Add-NSFW-Animations-to-Dialogues).
 
 <h1>Choices</h1>
 A DialogueLine can have choices attached to it. If a DialogueLine has at least one choice attached, the NextID will be ignored.
