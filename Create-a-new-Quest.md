@@ -36,7 +36,7 @@ taskInstance.Completion = TaskCompletion.Complete;
 
 To get a Mission and/or Task that you started earlier, use
 ```csharp
-var mission = NewMission.GetMissionByID("Your Unique Mission ID")[0];
+var mission = NewMission.GetMissionsByID("Your Unique Mission ID")[0];
 var task = mission.GetTasksByID("Your unique Task ID")[0];
 ```
 Note, that we do [0] here, assuming that there is only ever 1 of these mission and task.
